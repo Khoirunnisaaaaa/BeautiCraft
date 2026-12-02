@@ -1,14 +1,15 @@
 
 from flask import Flask, request, jsonify
-from bouquet import Bouquet
+from bouquet import Bouquet, BouquetPremium
 
 app = Flask(__name__)
 
 # Data katalog buket
 buket1 = Bouquet("Buket Mawar", 50000, 10)
 buket2 = Bouquet("Buket Boneka", 75000, 5)
+buket3 = BouquetPremium("Buket Premium", 150000, 5, "Boneka Mini")
 
-daftar_buket = [buket1, buket2]
+daftar_buket = [buket1, buket2, buket3]
 
 # Data pesanan sementara
 daftar_pesanan = []

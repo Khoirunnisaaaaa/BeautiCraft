@@ -20,3 +20,16 @@ class Bouquet:
             raise ValueError("Stok buket tidak mencukupi")
 
         return self.__harga * jumlah
+
+
+# Class turunan (Inheritance)
+class BouquetPremium(Bouquet):
+    def __init__(self, nama, harga, stok, bonus):
+        super().__init__(nama, harga, stok)
+        self.bonus = bonus
+
+    def tampilkan_info(self):
+        info = super().tampilkan_info()
+        info["jenis"] = "Premium"
+        info["bonus"] = self.bonus
+        return info
