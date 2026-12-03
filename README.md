@@ -106,6 +106,7 @@ Pengujian dilakukan menggunakan Postman dan browser dengan beberapa skenario, ya
 ## 9. Repository GitHub
 
 Repository proyek: https://github.com/Khoirunnisaaaaa/BeautiCraft
+Link video : https://drive.google.com/file/d/1Tf20IKjtvCwkShLfBq6nzTzuWcZP_Fpl/view
 
 ## 10. Pengembang
 
